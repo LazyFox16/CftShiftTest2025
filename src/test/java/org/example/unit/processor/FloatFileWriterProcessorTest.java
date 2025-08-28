@@ -4,7 +4,6 @@ import org.example.Constants;
 import org.example.exception.FatalException;
 import org.example.model.Arguments;
 import org.example.processor.FloatFileWriterProcessor;
-import org.example.processor.StringFileWriterProcessor;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

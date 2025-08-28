@@ -42,7 +42,7 @@ class StringFileWriterProcessorTest {
                 .outputFilesPath(tempDir.toString())
                 .build();
 
-        try (StringFileWriterProcessor processor = new StringFileWriterProcessor(arguments);) {
+        try (StringFileWriterProcessor processor = new StringFileWriterProcessor(arguments)) {
             processor.process(testString);
         }
 

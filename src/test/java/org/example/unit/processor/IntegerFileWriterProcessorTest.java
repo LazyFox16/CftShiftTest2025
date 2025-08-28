@@ -43,7 +43,7 @@ class IntegerFileWriterProcessorTest {
                 .outputFilesPath(tempDir.toString())
                 .build();
 
-        try (IntegerFileWriterProcessor processor = new IntegerFileWriterProcessor(arguments);) {
+        try (IntegerFileWriterProcessor processor = new IntegerFileWriterProcessor(arguments)) {
             processor.process(testString);
         }
 
